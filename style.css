@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8e7d8;
+  font-family: "Georgia", serif;
+  color: #2d1b3d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: #4b2b5a;
+  color: #f9f5ff;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  max-width: 700px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+header h1 {
+  color: #ffccff;
+  text-shadow: 2px 2px #000;
+  margin-bottom: 1rem;
+}
+
+header h2 {
+  color: #f7b6e2;
+  margin-bottom: 1.5rem;
+}
+
+h3 {
+  margin-bottom: 1rem;
+}
+
+ul, ol {
+  list-style-position: inside;
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto 2rem auto;
+}
+
+p {
+  margin-bottom: 1.5rem;
+}
+
+blockquote {
+  font-style: italic;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-left: 5px solid #ffccff;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 1.5rem auto;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 3rem 0;
+}
+
+img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #f9f5ff;
+  font-weight: bold;
+}
